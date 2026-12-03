@@ -12,3 +12,7 @@ Keep the "Funded by the European Union" emblem at least as prominent as the part
 
 ## Updating
 Activity status chips (`Done`, `Next`, `Planned`, `Ongoing`) and dates are in the "Activities" list. When a toolkit module is ready, link it in the "Toolkit" section (materials must be free and openly licensed).
+
+## Privacy, cookies and accessibility
+- Privacy & cookies policy lives on the main site: https://guimaraesinvolve.pt/privacy.html (linked in the footer and in the cookie notice, with `?lang=`).
+- No cookies or trackers. `localStorage` keys: `speakup-lang`, `speakup-notice`. Fonts self-hosted in `fonts/`. Colours meet WCAG AA contrast (teal text #00756B, coral buttons #D9363C).
